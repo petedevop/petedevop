@@ -1,8 +1,8 @@
 ### Hi there 👋 I'm Pete Gilham
 
-**DevOps Engineer**: Paradigm (Blink + Reth) · Credit Suisse · Gnosis · Algorand
-🚀 Building fast, stable infrastructure for cloud-native and low-latency systems.
-☁️ Leading teams in Kubernetes and DevOps excellence
+**DevOps Engineer:** Paradigm (Blink + Reth) · Credit Suisse · Gnosis · Algorand<br>
+🚀 Building fast, stable infrastructure for cloud-native and low-latency systems.<br>
+☁️ Hands on with Kubernetes and DevOps at scale<br>
 🎲 Game Master | 🛠️ Hobby coder | 🤖 Automating away the toil
 
 ---
