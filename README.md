@@ -1,7 +1,8 @@
 ### Hi there 👋 I'm Pete Gilham
 
-**Senior DevOps / Platform Engineer**: Paradigm (Blink + Reth) · Credit Suisse · Gnosis · Algorand
-🚀 Building fast, boring-in-the-best-way infrastructure for Kubernetes, cloud-native and low-latency systems.
+**DevOps Engineer**: Paradigm (Blink + Reth) · Credit Suisse · Gnosis · Algorand
+🚀 Building fast, stable infrastructure for cloud-native and low-latency systems.
+☁️ Leading teams in Kubernetes and DevOps excellence
 🎲 Game Master | 🛠️ Hobby coder | 🤖 Automating away the toil
 
 ---
@@ -9,7 +10,7 @@
 ### 💼 About Me
 
 - ⚙️ **Platform & DevOps engineer**: I tune the stack from the NIC and kernel up to the Kubernetes control plane
-- 🛠️ **Tech focus:** Kubernetes • Terraform • ArgoCD • Observability • Cost Optimisation • Developer Experience
+- 🛠️ **Tech focus:** Kubernetes • Terraform • Observability • Cost Optimisation • Developer Experience
 - ⚡ **Low-latency infra**: tuned Reth (the Rust Ethereum node), kernel and NICs for Blink at 25 ms p99 and 99.9% uptime
 - 🤖 **AI in ops**: built an AI gateway and wired agents into on-call so routine P3/P4 incidents fix themselves
 - 🧙 **Outside the terminal:**
